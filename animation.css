@@ -24,9 +24,10 @@ body {
 
 
 .mic-icon {
-    width: 30px;;
+    width: 30px;
      position: absolute;
     right: 20px;
+    transition: width .5s ease-in 1s;
 
 }
 
@@ -43,30 +44,35 @@ body {
     align-items: center;
     justify-content: center;
 
+    transition: width 1.5s ease-in;
+
 }
 
 .input{
+    width: 100%;
     background-color: transparent;
     border: none;
     margin: 10px 50px;
     outline: none;
     color: rgba(100, 100, 100);
+    transition: width 1s ease-in 0.5s;
+
 }
 
 
 
-.active .search-bar-container {
+.search-bar-container.active {
     width: 50px;
 
 }
 
 .active .input {
-    width: 0;
+ visibility: hidden;
 
 }
 
 
 .active .mic-icon {
-    width: 0; 
+    visibility: hidden;
 
 }
